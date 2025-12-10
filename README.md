@@ -1,0 +1,1 @@
+# Health Journal - Full Stack Project (Vite + React + MongoDB)
